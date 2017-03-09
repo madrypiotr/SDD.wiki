@@ -1,5 +1,5 @@
-# Witajcie w Testach Systemu Deliberacyjno Decyzyjnego
-## Budujemy tutaj narzędzie dla zarządzania społecznością przez jej Ogół
+## Witajcie w Testach Systemu Deliberacyjno Decyzyjnego
+### Budujemy tutaj narzędzie dla zarządzania społecznością przez jej Ogół
 
 System ten ma umożliwić wpływ każdemu na wszystko w ramach społeczności nim objętej. Zasadą nadrzędną jest równy dostęp do wnioskowania, uzgadniania i głosowania pomysłów, wniosków, projektów.
 
